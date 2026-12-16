@@ -3,32 +3,37 @@
 APKs do app **Xô Alexandre** (bloqueio de notificações por horário, Android 13+).
 O código-fonte fica apenas na máquina do desenvolvedor; aqui ficam só os APKs anexados às releases.
 
-## Versão atual: v0.5
+## Versão atual: v0.6 (Fase 1 - fundação)
 
-- Release: https://github.com/talles-git/xo-alexandre-releases/releases/tag/v0.5
-- Download direto: https://github.com/talles-git/xo-alexandre-releases/releases/download/v0.5/xo-alexandre-v0.5.apk
+- Release: https://github.com/talles-git/xo-alexandre-releases/releases/tag/v0.6
+- Download direto: https://github.com/talles-git/xo-alexandre-releases/releases/download/v0.6/xo-alexandre-v0.6.apk
 
-Novidade da v0.5: botão **Copiar log** na tela de teste (copia as últimas linhas do log para a área de transferência).
+Novidades da v0.6:
+- Abas na parte de baixo: **Início**, **Apps**, **Acessos**, **Diagnóstico**.
+- Banco Room único (configuração, backups de canais, log, estado).
+- Tela **Acessos**: assistente de permissões com o status real e botões para cada configuração do Android (associação companion, acesso às notificações, configurações restritas, alarmes exatos, notificações do app, bateria, instalar apps desconhecidos).
+- Tela **Início**: configuração salva no Room, aviso de backups guardados e cartão de atualização.
+- Tela **Diagnóstico**: backups no Room, log com Copiar/Limpar e botão **Abrir testes da Fase 0** (a ferramenta de canais continua lá).
+- A aba **Apps** ainda é placeholder (Fase 2).
 
-Se você já tem a **v0.3 ou v0.4** instalada: abra o app e toque em **Verificar atualização** (ou reabra o app; ele verifica 1x/dia) — o cartão da v0.5 aparece, toque em **Baixar e instalar v0.5** e confirme no instalador do Android. A atualização é por cima e preserva os dados.
+Se você já tem a **v0.3 ou mais nova**: abra o app → **Verificar atualização** (ou reabra) → cartão da v0.6 → **Baixar e instalar v0.6** → confirme no instalador. A atualização é por cima e preserva associação, permissões e dados.
 Quem está na v0.2-teste (sem verificador) instala pelo link direto acima.
 
-## Testar o app (Fase 0)
+## Depois de atualizar
 
-1. Abra o app e toque em **Associar aparelho Bluetooth (seletor do sistema)**. Ligue a Localização (GPS) e o Bluetooth; escolha qualquer aparelho Bluetooth por perto e confirme. (A associação self-managed não é permitida pelo Android para apps comuns.)
-2. Se o Android bloquear por "configurações restritas": Configurações > Apps > Xô Alexandre > menu (3 pontos) > **Permitir configurações restritas**.
-3. Depois de associar, o app chama o pedido de acesso às notificações sozinho; se não conceder, use os botões de acesso às notificações e **Atualizar estado**. Os três itens devem ficar OK.
-4. Em **Canais dos apps**, escolha WhatsApp Business ou Teams, toque em **Listar canais de ...** e selecione o canal principal de mensagens (`individual_chat_defaults_5` no WhatsApp Business).
-5. Teste **Silenciar**, **Bloquear (NONE)** e **Restaurar**, mandando mensagens de teste de outro celular.
-6. Se algo falhar, toque em **Copiar log** e cole o texto.
+1. Abra **Acessos** e confira o status de cada item; use os botões para completar o que estiver PENDENTE.
+2. Em **Início**, veja a configuração salva no Room e o cartão de atualização.
+3. Em **Diagnóstico**, veja o log do banco; o botão **Abrir testes da Fase 0** leva à ferramenta de canais (selecionar WhatsApp Business/Teams, Silenciar, Bloquear NONE, Restaurar, Copiar log).
+4. **Antes de desinstalar**, abra os testes da Fase 0 e toque em **Restaurar todos os backups**.
 
-## Outras versões
+## Versões anteriores
 
-- v0.4 (latest anterior, teste de atualização): https://github.com/talles-git/xo-alexandre-releases/releases/tag/v0.4
+- v0.5 (Copiar log): https://github.com/talles-git/xo-alexandre-releases/releases/tag/v0.5
+- v0.4 (teste de atualização): https://github.com/talles-git/xo-alexandre-releases/releases/tag/v0.4
 - v0.3 (verificador de atualização): https://github.com/talles-git/xo-alexandre-releases/releases/tag/v0.3
 - v0.2-teste (associação Bluetooth): https://github.com/talles-git/xo-alexandre-releases/releases/tag/v0.2-teste
 - Todas as releases: https://github.com/talles-git/xo-alexandre-releases/releases
 
 ## Aviso
 
-Esta versão de teste altera canais de notificação de verdade. Use **Restaurar** ou **Restaurar todos os backups** antes de desinstalar o app. Os backups ficam salvos no aparelho; se o app fechar, reabra e toque em Restaurar todos os backups.
+As ferramentas de teste alteram canais de notificação de verdade. Use **Restaurar** / **Restaurar todos os backups** antes de desinstalar o app.
